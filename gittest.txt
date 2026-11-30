@@ -1,1 +1,2 @@
 This is gittest.txt.
+This is a new line.
